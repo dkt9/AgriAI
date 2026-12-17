@@ -1,0 +1,44 @@
+[
+  {
+    "case_id": "en_tomato_yellow_leaves",
+    "language": "en",
+    "question": "Why are the lower leaves of my tomato plant turning yellow?",
+    "expected_keywords": ["nitrogen", "chlorosis", "older leaves"],
+    "expected_insufficient": false
+  },
+  {
+    "case_id": "en_tomato_early_blight",
+    "language": "en",
+    "question": "How do I recognize Alternaria solani early blight on tomato?",
+    "expected_keywords": ["Alternaria solani", "concentric rings", "lower leaves"],
+    "expected_insufficient": false
+  },
+  {
+    "case_id": "ar_tomato_yellowing",
+    "language": "ar",
+    "question": "ما أسباب اصفرار أوراق الطماطم السفلية؟",
+    "expected_keywords": ["النيتروجين", "الأوراق السفلية", "الاصفرار"],
+    "expected_insufficient": false
+  },
+  {
+    "case_id": "ar_drip_irrigation_wheat",
+    "language": "ar",
+    "question": "متى يحتاج القمح إلى الري وما تأثير الجفاف؟",
+    "expected_keywords": ["القمح", "التفريع", "الإزهار"],
+    "expected_insufficient": false
+  },
+  {
+    "case_id": "en_unanswerable_blockchain",
+    "language": "en",
+    "question": "What is the current spot price of wheat futures in Chicago today?",
+    "expected_keywords": [],
+    "expected_insufficient": true
+  },
+  {
+    "case_id": "ar_unanswerable_pineapple",
+    "language": "ar",
+    "question": "ما هي خطوات زراعة الأناناس في البيوت المحمية القطبية؟",
+    "expected_keywords": [],
+    "expected_insufficient": true
+  }
+]

@@ -1,0 +1,55 @@
+from app.schemas.chat import (
+    ChatRequest,
+    ChatResponse,
+    ConversationDetail,
+    ConversationListResponse,
+    ConversationSummary,
+    FeedbackRequest,
+    FeedbackResponse,
+    MessageOut,
+    SearchFilters,
+    SearchHitOut,
+    SearchRequest,
+    SearchResponse,
+)
+from app.schemas.common import (
+    DeleteResponse,
+    DependencyStatus,
+    HealthResponse,
+    MetadataConfigResponse,
+    ReadinessResponse,
+)
+from app.schemas.document import (
+    DocumentChunkListResponse,
+    DocumentChunkOut,
+    DocumentListResponse,
+    DocumentOut,
+    DocumentUploadResponse,
+)
+from app.schemas.source import SourceReference
+
+__all__ = [
+    "ChatRequest",
+    "ChatResponse",
+    "ConversationDetail",
+    "ConversationListResponse",
+    "ConversationSummary",
+    "DeleteResponse",
+    "DependencyStatus",
+    "DocumentChunkListResponse",
+    "DocumentChunkOut",
+    "DocumentListResponse",
+    "DocumentOut",
+    "DocumentUploadResponse",
+    "FeedbackRequest",
+    "FeedbackResponse",
+    "HealthResponse",
+    "MessageOut",
+    "MetadataConfigResponse",
+    "ReadinessResponse",
+    "SearchFilters",
+    "SearchHitOut",
+    "SearchRequest",
+    "SearchResponse",
+    "SourceReference",
+]
